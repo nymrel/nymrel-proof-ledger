@@ -32,7 +32,7 @@ keywords = [
   "nymrel",
 ]
 dependencies = [
-  "cryptography>=50.0.1,<51",
+  "cryptography>=50.0.1,<52",
   "rfc8785==0.1.4",
 ]
 
