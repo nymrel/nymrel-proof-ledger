@@ -1,5 +1,7 @@
 # Nymrel Proof Ledger
 
+Built by [Nymrel](https://nymrel.com/?utm_source=github&sourceLabel=nymrel-proof-ledger) — **Autonomous Business Operations** (*Autonomous. Governed. Proven.*).
+
 Nymrel Proof Ledger is a dual-runtime cryptographic attestation library and CLI for
 producing portable, offline-verifiable proof receipts.
 
